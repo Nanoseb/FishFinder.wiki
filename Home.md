@@ -14,7 +14,7 @@ https://github.com/victzh/xn297_reveng
 
 
 # Progress
-We managed to see the 2 vertical band in a waterfall corresponding to the 2 frequencies of the GFSK around 2.400126GHz.
+We managed to see the 2 vertical bands in a waterfall corresponding to the 2 frequencies of the GFSK around 2.400126GHz.
 
 Attempt to demodulate the signal, using a gqrx fm demodulator doesn't seem to work, (signal very weak as well), probably need to tweak gain?
 
