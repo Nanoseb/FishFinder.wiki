@@ -11,6 +11,11 @@ https://mcumix.blogspot.co.uk/2016/07/reverse-engineering-24ghz-rf-chip-xn297.ht
 https://github.com/victzh/xn297_reveng
 
 # How does the device works
+2 parts, 
+- the screen that receive sonar, temperature, battery level from the second part
+- the sonar
+
+The sonar knows when the screen is listening (a led blinks)
 
 
 # Progress
